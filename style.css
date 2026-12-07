@@ -193,6 +193,7 @@ footer.site a { color: var(--muted); }
   border-radius: 20px;
 }
 .pair.landscape .iphone { width: 22%; }
+.pair.solo { padding: 0; }
 .spotlight p { margin: 0; color: var(--muted); }
 
 .feature { border-top: 3px solid var(--accent-2); }
@@ -259,4 +260,22 @@ footer.site a { color: var(--muted); }
   .hero h1 { font-size: 32px; }
   .hero .tagline { font-size: 18px; }
   nav.site { gap: 14px; }
+}
+
+.banner { margin: -40px 0 8px; overflow: hidden; }
+.banner img { display: block; width: 100%; height: clamp(220px, 30vw, 460px); object-fit: cover; }
+
+/* Four iPhone screens in a row under the hero. */
+.phones { display: flex; justify-content: center; gap: 3%; margin: 0 auto 56px; max-width: 1000px; }
+.phones img {
+  display: block;
+  width: 22%;
+  height: auto;
+  border-radius: 20px;
+  border: 1px solid var(--rule);
+  box-shadow: var(--shadow);
+}
+@media (max-width: 560px) {
+  .phones img { width: 30%; border-radius: 14px; }
+  .phones img:nth-child(4) { display: none; }
 }
